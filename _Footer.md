@@ -1,0 +1,1 @@
+Rook game created by Hasbro. Software created by Nathan Esau under the GPL-3 license.
