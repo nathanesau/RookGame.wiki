@@ -8,24 +8,38 @@ Rook is a "partnership" card game. The main window is shown below.
 * Each round there are two teams, competing to win a maximum of 120 points.
 * The 120 points come from the following cards:
 
-   * 20 points for the "Rook" (a special wild-card)
-   * 10 points for each "14".
-   * 10 points for each "10".
-   * 5 points for each "5".
+   1. 20 points for the "Rook" (a special wild-card)
+   2. 10 points for each "14".
+   3. 10 points for each "10".
+   4. 5 points for each "5".
 
 * Each round, the four players are dealt 13 cards each and 5 cards are dealt to the "nest".
+
+  [[https://raw.githubusercontent.com/nathanesau/RookGame/master/wiki/player_one_cards.PNG|alt=playerOneCards]]
+
 * After the cards are dealt, there is a "bid" phase.
 
-[[https://raw.githubusercontent.com/nathanesau/RookGame/master/wiki/bid_dialog.PNG|alt=bidDialog]]
+  [[https://raw.githubusercontent.com/nathanesau/RookGame/master/wiki/bid_dialog.PNG|alt=bidDialog]]
 
 * During the "bid" phase, each player takes turns bidding for the following rights:
    
-  * The right to swap up to 5 cards from their hand with the "nest" (to improve their hand).
-  * The right to pick a "trump".
+  [[https://raw.githubusercontent.com/nathanesau/RookGame/master/wiki/middle_dialog.PNG|alt=middleDialog]]
+
+  1. The right to swap up to 5 cards from their hand with the "nest" (to improve their hand).
+
+    [[https://raw.githubusercontent.com/nathanesau/RookGame/master/wiki/nest_dialog.PNG|alt=nestDialog]]
+
+  2. The right to pick a "trump".
+ 
+     [[https://raw.githubusercontent.com/nathanesau/RookGame/master/wiki/trump_dialog.PNG|alt=trumpDialog]]
+
      * The trump is the best suit for that round (it beats all other suits).
      * A player would prefer to have as many cards as possible of one suit and pick that suit as trump.
 
-  * The right to pick a "partner" card (who will be on their team for that round).
+  3. The right to pick a "partner" card (who will be on their team for that round).
+
+     [[https://raw.githubusercontent.com/nathanesau/RookGame/master/wiki/partner_dialog.PNG|alt=partnerDialog]]
+
       * The player would typically pick the "14" of trump as partner (if they don't have that card).
       * The "Rook", a "14" of another suit or a "13" or "12" of trump are other popular partner cards.
 
@@ -42,6 +56,8 @@ Rook is a "partnership" card game. The main window is shown below.
 
 * During the "play" phase, each team competes to win a maximum of 120 points.
 
+   [[https://raw.githubusercontent.com/nathanesau/RookGame/master/wiki/play_phase.PNG|alt=playPhase]]
+
    * Some of these points may be in the "middle", depending on which cards the winning "bidder" selected.
    * The player who won the bid starts the "play" phase, by playing a card.
    * Then, the other players each play a card (in order).
@@ -54,14 +70,14 @@ Rook is a "partnership" card game. The main window is shown below.
    * The partner may want to "feed" points to their teammate, but this could expose their identify.
    * As you may already be able to tell, there is a lot of strategy involved during the "play" phase.
 
-# Interface
+* At the end of the round, the scores will be displayed.
 
-The main game window is shown below:
+  [[https://raw.githubusercontent.com/nathanesau/RookGame/master/wiki/scores_result.PNG|alt=scoresResult]]
 
-# Bidding phase
+* The scores can be viewed at any time from the "Game" menu in the menu bar.
 
-In the bidding phase, each player takes turns bidding for the right to choose cards from the middle, pick the trump and pick a partner to be on their team. The winning "bidder" must win at *least* as many points as their "bid" or else they lose points. Note that the maximum possible bid is 120 points.
+  [[https://raw.githubusercontent.com/nathanesau/RookGame/master/wiki/score_history.PNG|alt=scoreHistory]]
 
-For example, let's say Player 1 (Nate) wins the bid for 85 points. 
+* Games can be saved using the "Save game" option in the menu bar or game menu. Doing so will bring up a file select screen:
 
-<br />
+  [[https://raw.githubusercontent.com/nathanesau/RookGame/master/wiki/file_select_dialog.PNG|alt=fileSelectDialog]]
