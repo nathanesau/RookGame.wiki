@@ -65,6 +65,7 @@ Rook is a "partnership" card game. The main window is shown below.
      * The other players must follow suit (if they have any cards matching the suit of the first card played, they must play one of those cards).
      * For example, suppose player 1 won the bid. They would start with say, the "8" of yellow.
      * Then player 2 may play the "14" of yellow, player 3 may play the "13" of yellow and player 4 may play the "9" of yellow.
+
        [[https://raw.githubusercontent.com/nathanesau/RookGame/master/wiki/hand_result.PNG|alt=handResult]]
 
    * During the "play" phase, it is a mystery at first who the partner is (until they play the "partner" card).
