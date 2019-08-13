@@ -52,7 +52,7 @@ Rook is a "partnership" card game. The main window is shown below.
  
    * The reason is that the player who won the bid (together with their partner) must win as many points as they bid.
    * If they do not win enough points, they will have a negative score that round.
-   * For example, if player 1 won the bid for 85 points but their team only got 80 points in the round, they score -80 that round.  
+   * For example, if player 1 won the bid for 85 points but their team only got 80 points in the round, they score -85 that round.  
 
 * During the "play" phase, each team competes to win a maximum of 120 points.
 
@@ -63,11 +63,15 @@ Rook is a "partnership" card game. The main window is shown below.
    * Then, the other players each play a card (in order).
 
      * The other players must follow suit (if they have any cards matching the suit of the first card played, they must play one of those cards).
-     * For example, suppose player 1 won the bid. They would start with say, the "11" of black.
-     * Then player 2 may play the "12" of black, player 3 may play the "8" of black and player 4 may play the "6" of black.
+     * For example, suppose player 1 won the bid. They would start with say, the "8" of yellow.
+     * Then player 2 may play the "14" of yellow, player 3 may play the "13" of yellow and player 4 may play the "9" of yellow.
+       [[https://raw.githubusercontent.com/nathanesau/RookGame/master/wiki/hand_result.PNG|alt=handResult]]
 
    * During the "play" phase, it is a mystery at first who the partner is (until they play the "partner" card).
-   * The partner may want to "feed" points to their teammate, but this could expose their identify.
+   * The partner may want to "feed" points to their teammate, but this could expose their identity like below.
+
+      [[https://raw.githubusercontent.com/nathanesau/RookGame/master/wiki/partner_result.PNG|alt=partnerResult]]
+   
    * As you may already be able to tell, there is a lot of strategy involved during the "play" phase.
 
 * At the end of the round, the scores will be displayed.
