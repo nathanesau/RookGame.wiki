@@ -1,3 +1,13 @@
-# Cpu Design
+# Choosing how much to bid
 
-todo
+
+# Choosing cards from the middle
+
+
+# Choosing a trump
+
+
+# Choosing a partner
+
+
+# Choosing which card to play
