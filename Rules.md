@@ -2,7 +2,7 @@
 
 Rook is a "partnership" card game. The main window is shown below.
 
-![Main Window](https://github.com/nathanesau/RookGame/blob/master/wiki/main_window.PNG)
+![Main Window](https://github.com/nathanesau/RookGame/blob/master/wiki/nameTags.PNG)
 
 * The game consists of several rounds.
 * Each round there are two teams, competing to win a maximum of 120 points.
