@@ -22,11 +22,27 @@ CPU will try to win the bid for as low as possible. For example, suppose current
 
 # Choosing cards from the middle
 
+Function is ``Cpu::selectNest()``.
+
+First, we need to determine information by suit:
+
+* how many cards the computer has of each suit
+* how high are the cards within each suit
+
+Assume we have an array of with all this information (the "SuitInfoArray"). Next, assume computer's hand is a combination of their original hand with all the middle cards. We want to select the best 13 cards from this "combined" hand.
+
+Define a "CardQualityQueue" as a queue containing the player's best cards at the front and worst cards at the back. The "best" cards will be the highest cards of the player's best suit. We can use the "SuitInfoArray" to get the "CardQualityQueue".
+
+Then, we just select the first 13 cards from the card quality queue subject to the constraint that we may not take more than 3/4/5 cards from the middle.
 
 # Choosing a trump
 
+Once again assume we have the "SuitInfoArray" (see method for choosing cards from the middle). Then just select the suit at the front of the "SuitInfoArray".
 
 # Choosing a partner
 
+Partner is condtional on choice of trump. Assume we know what trump will be chosen. Find the highest card of this suit and pick that as partner/
 
 # Choosing which card to play
+
+todo
