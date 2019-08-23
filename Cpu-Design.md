@@ -45,4 +45,4 @@ Partner is condtional on choice of trump. Assume we know what trump will be chos
 
 # Choosing which card to play
 
-todo
+See ``cpu.h`` and ``cpu.cpp``.
